@@ -1,0 +1,17 @@
+
+# Python environment
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local environment variables and secrets
+.env
+
+# Editor settings
+.vscode/
+
+# Large or locally generated project data
+data/raw/
+data/processed/
