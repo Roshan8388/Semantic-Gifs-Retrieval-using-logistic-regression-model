@@ -1,17 +1,24 @@
-
 # Python environment
 .venv/
+venv/
+build/
+dist/
+*.egg-info/
 
-# Python-generated files
+# Python cache
 __pycache__/
 *.py[cod]
 
-# Local environment variables and secrets
+# Local env and editors
 .env
-
-# Editor settings
 .vscode/
+.idea/
+.DS_Store
 
-# Large or locally generated project data
-data/raw/
-data/processed/
+# Local media, extracted frames, embeddings, and user feedback
+data/incoming/*
+!data/incoming/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
