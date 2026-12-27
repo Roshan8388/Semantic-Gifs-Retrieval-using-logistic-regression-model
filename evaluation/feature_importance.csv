@@ -1,0 +1,7 @@
+feature,mean_coef,std_coef
+Prior relevant rating for this GIF,1.2633,0.0756
+CLIP best-frame similarity,0.1696,0.0406
+Prior not-relevant rating for this GIF,-0.1439,0.0444
+Similarity to not-relevant GIFs,-0.1002,0.1027
+Description-query text similarity,-0.0593,0.0134
+Similarity to relevant GIFs,-0.0464,0.102

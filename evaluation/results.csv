@@ -1,0 +1,156 @@
+query,method,relevant_gifs,judged_gifs,P@5,Recall@5,nDCG@5,P@10,Recall@10,nDCG@10,MRR,MAP
+i am bored with this work,CLIP baseline,1,7,0.0,0.0,0.0,0.0,0.0,0.0,0.029411764705882353,0.029411764705882353
+i am bored with this work,Description hybrid (raw),1,7,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.02
+i am bored with this work,Description hybrid (calibrated),1,7,0.0,0.0,0.0,0.0,0.0,0.0,0.027777777777777776,0.027777777777777776
+i am bored with this work,Reranker (LQOO - LR),1,7,0.0,0.0,0.0,0.1,1.0,0.3010299956639812,0.1111111111111111,0.1111111111111111
+i am bored with this work,Reranker (LQOO - Ridge),1,7,0.0,0.0,0.0,0.1,1.0,0.3010299956639812,0.1111111111111111,0.1111111111111111
+i am doing the project review of students since morning,CLIP baseline,4,5,0.2,0.25,0.3903800499921017,0.2,0.5,0.5205067333228022,1.0,0.3953850142597874
+i am doing the project review of students since morning,Description hybrid (raw),4,5,0.0,0.0,0.0,0.1,0.25,0.13012668333070054,0.14285714285714285,0.09592315186944342
+i am doing the project review of students since morning,Description hybrid (calibrated),4,5,0.2,0.25,0.3903800499921017,0.2,0.5,0.5135312443624667,1.0,0.3875
+i am doing the project review of students since morning,Reranker (LQOO - LR),4,5,0.6,0.75,0.75369761125927,0.3,0.75,0.75369761125927,1.0,0.6171536796536796
+i am doing the project review of students since morning,Reranker (LQOO - Ridge),4,5,0.6,0.75,0.6096199500078984,0.3,0.75,0.6096199500078984,0.5,0.494551282051282
+i am feeling sleepy but i cant because i need to study for exam,CLIP baseline,3,7,0.2,0.3333333333333333,0.23463936301137822,0.2,0.6666666666666666,0.40179981797758046,0.3333333333333333,0.29365079365079366
+i am feeling sleepy but i cant because i need to study for exam,Description hybrid (raw),3,7,0.2,0.3333333333333333,0.18154179253735267,0.2,0.6666666666666666,0.3379680345449381,0.2,0.1804232804232804
+i am feeling sleepy but i cant because i need to study for exam,Description hybrid (calibrated),3,7,0.2,0.3333333333333333,0.46927872602275644,0.2,0.6666666666666666,0.6364391809889587,1.0,0.4944444444444444
+i am feeling sleepy but i cant because i need to study for exam,Reranker (LQOO - LR),3,7,0.6,1.0,1.0,0.3,1.0,1.0,1.0,1.0
+i am feeling sleepy but i cant because i need to study for exam,Reranker (LQOO - Ridge),3,7,0.6,1.0,1.0,0.3,1.0,1.0,1.0,1.0
+I am just bored i dont want to work anymore,CLIP baseline,7,14,0.4,0.2857142857142857,0.5087403079104241,0.3,0.42857142857142855,0.4917715788042037,1.0,0.3874592113268072
+I am just bored i dont want to work anymore,Description hybrid (raw),7,14,0.2,0.14285714285714285,0.13120507751234178,0.2,0.2857142857142857,0.19305050952434957,0.2,0.14998654590457947
+I am just bored i dont want to work anymore,Description hybrid (calibrated),7,14,0.4,0.2857142857142857,0.38356636737133565,0.3,0.42857142857142855,0.39757965193950456,0.5,0.3139938556067588
+I am just bored i dont want to work anymore,Reranker (LQOO - LR),7,14,0.6,0.42857142857142855,0.4468535299918563,0.3,0.42857142857142855,0.3621576404427382,0.3333333333333333,0.4068812140240711
+I am just bored i dont want to work anymore,Reranker (LQOO - Ridge),7,14,0.6,0.42857142857142855,0.4468535299918563,0.3,0.42857142857142855,0.3621576404427382,0.3333333333333333,0.40450026164311875
+i am late for my class,CLIP baseline,4,32,0.0,0.0,0.0,0.1,0.25,0.13905617951077562,0.16666666666666666,0.09190930388219545
+i am late for my class,Description hybrid (raw),4,32,0.0,0.0,0.0,0.0,0.0,0.0,0.016666666666666666,0.03621564567698961
+i am late for my class,Description hybrid (calibrated),4,32,0.0,0.0,0.0,0.1,0.25,0.123151194370365,0.125,0.07857142857142857
+i am late for my class,Reranker (LQOO - LR),4,32,0.2,0.25,0.15101961822780524,0.1,0.25,0.15101961822780524,0.2,0.1637775268210051
+i am late for my class,Reranker (LQOO - Ridge),4,32,0.2,0.25,0.16812753627111746,0.2,0.5,0.2856436410275446,0.25,0.17930555555555555
+i am missing my family,CLIP baseline,3,4,0.2,0.3333333333333333,0.2960819109658652,0.1,0.3333333333333333,0.2960819109658652,0.5,0.22330623306233063
+i am missing my family,Description hybrid (raw),3,4,0.0,0.0,0.0,0.0,0.0,0.0,0.020833333333333332,0.028810160427807485
+i am missing my family,Description hybrid (calibrated),3,4,0.2,0.3333333333333333,0.23463936301137822,0.1,0.3333333333333333,0.23463936301137822,0.3333333333333333,0.15214481112857225
+i am missing my family,Reranker (LQOO - LR),3,4,0.4,0.6666666666666666,0.6713860725233041,0.3,1.0,0.812653045383133,1.0,0.611111111111111
+i am missing my family,Reranker (LQOO - Ridge),3,4,0.4,0.6666666666666666,0.6713860725233041,0.2,0.6666666666666666,0.6713860725233041,1.0,0.5833333333333334
+I am so tired i dont want to do engineering,CLIP baseline,4,6,0.4,0.5,0.6366824387328317,0.3,0.75,0.7668091220635322,1.0,0.6298701298701298
+I am so tired i dont want to do engineering,Description hybrid (raw),4,6,0.2,0.25,0.16812753627111746,0.1,0.25,0.16812753627111746,0.25,0.1412080458230053
+I am so tired i dont want to do engineering,Description hybrid (calibrated),4,6,0.4,0.5,0.5855700749881525,0.3,0.75,0.7246262544989281,1.0,0.5620748299319728
+I am so tired i dont want to do engineering,Reranker (LQOO - LR),4,6,0.6,0.75,0.8318724637288826,0.4,1.0,0.9493885684853097,1.0,0.8611111111111112
+I am so tired i dont want to do engineering,Reranker (LQOO - Ridge),4,6,0.6,0.75,0.8318724637288826,0.4,1.0,0.9493885684853097,1.0,0.8611111111111112
+i cant go to home because i have exam at that time,CLIP baseline,2,5,0.2,0.5,0.3065735963827292,0.1,0.5,0.3065735963827292,0.3333333333333333,0.18361581920903955
+i cant go to home because i have exam at that time,Description hybrid (raw),2,5,0.0,0.0,0.0,0.0,0.0,0.0,0.08333333333333333,0.05861581920903955
+i cant go to home because i have exam at that time,Description hybrid (calibrated),2,5,0.2,0.5,0.2640681225725909,0.1,0.5,0.2640681225725909,0.25,0.14166666666666666
+i cant go to home because i have exam at that time,Reranker (LQOO - LR),2,5,0.2,0.5,0.38685280723454163,0.1,0.5,0.38685280723454163,0.5,0.34090909090909094
+i cant go to home because i have exam at that time,Reranker (LQOO - Ridge),2,5,0.2,0.5,0.38685280723454163,0.1,0.5,0.38685280723454163,0.5,0.3333333333333333
+i decided to go to trekking today but it is raining,CLIP baseline,8,15,0.6,0.375,0.6992148198508501,0.4,0.5,0.611568281162677,1.0,0.49308583399576045
+i decided to go to trekking today but it is raining,Description hybrid (raw),8,15,0.4,0.25,0.30078518014914984,0.2,0.25,0.22432294601898897,0.3333333333333333,0.16134140518506082
+i decided to go to trekking today but it is raining,Description hybrid (calibrated),8,15,0.6,0.375,0.6843515475204855,0.4,0.5,0.5901779130901621,1.0,0.44605293396990947
+i decided to go to trekking today but it is raining,Reranker (LQOO - LR),8,15,1.0,0.625,1.0,0.7,0.875,0.9202054614375518,1.0,0.9416666666666667
+i decided to go to trekking today but it is raining,Reranker (LQOO - Ridge),8,15,1.0,0.625,1.0,0.7,0.875,0.9202054614375518,1.0,0.9519230769230769
+i dont know whats happening,CLIP baseline,8,26,0.0,0.0,0.0,0.0,0.0,0.0,0.043478260869565216,0.0759375072482714
+i dont know whats happening,Description hybrid (raw),8,26,0.0,0.0,0.0,0.0,0.0,0.0,0.07142857142857142,0.08311207083874136
+i dont know whats happening,Description hybrid (calibrated),8,26,0.0,0.0,0.0,0.0,0.0,0.0,0.05263157894736842,0.07634838724011697
+i dont know whats happening,Reranker (LQOO - LR),8,26,0.0,0.0,0.0,0.1,0.125,0.07979453856244817,0.125,0.19713275576762415
+i dont know whats happening,Reranker (LQOO - Ridge),8,26,0.0,0.0,0.0,0.1,0.125,0.07979453856244817,0.125,0.18057210810748545
+i find that girl so crazy,CLIP baseline,3,8,0.0,0.0,0.0,0.1,0.3333333333333333,0.16716045496620227,0.16666666666666666,0.1257936507936508
+i find that girl so crazy,Description hybrid (raw),3,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0625,0.04007952419139268
+i find that girl so crazy,Description hybrid (calibrated),3,8,0.0,0.0,0.0,0.0,0.0,0.0,0.09090909090909091,0.10332421201986419
+i find that girl so crazy,Reranker (LQOO - LR),3,8,0.4,0.6666666666666666,0.7653606369886217,0.2,0.6666666666666666,0.7653606369886217,1.0,0.7254901960784313
+i find that girl so crazy,Reranker (LQOO - Ridge),3,8,0.4,0.6666666666666666,0.7653606369886217,0.2,0.6666666666666666,0.7653606369886217,1.0,0.7291666666666666
+i got caught while cheating in exam,CLIP baseline,3,8,0.2,0.3333333333333333,0.18154179253735267,0.1,0.3333333333333333,0.18154179253735267,0.2,0.1058080808080808
+i got caught while cheating in exam,Description hybrid (raw),3,8,0.2,0.3333333333333333,0.20210734650054757,0.1,0.3333333333333333,0.20210734650054757,0.25,0.11149825783972124
+i got caught while cheating in exam,Description hybrid (calibrated),3,8,0.2,0.3333333333333333,0.20210734650054757,0.1,0.3333333333333333,0.20210734650054757,0.25,0.1183788121990369
+i got caught while cheating in exam,Reranker (LQOO - LR),3,8,0.4,0.6666666666666666,0.38364913903790027,0.3,1.0,0.5508095940041026,0.25,0.3833333333333333
+i got caught while cheating in exam,Reranker (LQOO - Ridge),3,8,0.4,0.6666666666666666,0.4367467095119258,0.3,1.0,0.6039071644781281,0.3333333333333333,0.4444444444444444
+i got selected in scholarship,CLIP baseline,4,14,0.4,0.5,0.4144299250118475,0.3,0.75,0.5272750663607827,0.5,0.40192307692307694
+i got selected in scholarship,Description hybrid (raw),4,14,0.2,0.25,0.19519002499605084,0.1,0.25,0.19519002499605084,0.3333333333333333,0.11661382934949313
+i got selected in scholarship,Description hybrid (calibrated),4,14,0.2,0.25,0.24630238874073,0.2,0.5,0.369453583111095,0.5,0.26325757575757575
+i got selected in scholarship,Reranker (LQOO - LR),4,14,0.4,0.5,0.5585075862632192,0.3,0.75,0.6816587806335841,1.0,0.5520833333333334
+i got selected in scholarship,Reranker (LQOO - Ridge),4,14,0.4,0.5,0.5585075862632192,0.4,1.0,0.8104089071229301,1.0,0.6
+I got very low marks in my exams,CLIP baseline,4,5,0.4,0.5,0.44149241373678083,0.2,0.5,0.44149241373678083,0.5,0.31620959194488607
+I got very low marks in my exams,Description hybrid (raw),4,5,0.0,0.0,0.0,0.0,0.0,0.0,0.09090909090909091,0.05766317016317016
+I got very low marks in my exams,Description hybrid (calibrated),4,5,0.2,0.25,0.24630238874073,0.2,0.5,0.369453583111095,0.5,0.2120681953543776
+I got very low marks in my exams,Reranker (LQOO - LR),4,5,0.8,1.0,0.7606395682357036,0.4,1.0,0.7606395682357036,0.5,0.6791666666666667
+I got very low marks in my exams,Reranker (LQOO - Ridge),4,5,0.8,1.0,0.7606395682357036,0.4,1.0,0.7606395682357036,0.5,0.6791666666666667
+I lost my phone,CLIP baseline,1,10,0.0,0.0,0.0,0.0,0.0,0.0,0.022222222222222223,0.022222222222222223
+I lost my phone,Description hybrid (raw),1,10,0.0,0.0,0.0,0.0,0.0,0.0,0.017857142857142856,0.017857142857142856
+I lost my phone,Description hybrid (calibrated),1,10,0.0,0.0,0.0,0.0,0.0,0.0,0.022222222222222223,0.022222222222222223
+I lost my phone,Reranker (LQOO - LR),1,10,0.0,0.0,0.0,0.0,0.0,0.0,0.02040816326530612,0.02040816326530612
+I lost my phone,Reranker (LQOO - Ridge),1,10,0.0,0.0,0.0,0.0,0.0,0.0,0.020833333333333332,0.020833333333333332
+I love listening to songs and chill,CLIP baseline,2,4,0.2,0.5,0.6131471927654584,0.2,1.0,0.8315546295836225,1.0,0.6666666666666666
+I love listening to songs and chill,Description hybrid (raw),2,4,0.0,0.0,0.0,0.1,0.5,0.17723928678404774,0.1,0.09545454545454546
+I love listening to songs and chill,Description hybrid (calibrated),2,4,0.4,1.0,0.8503449055347546,0.2,1.0,0.8503449055347546,1.0,0.7
+I love listening to songs and chill,Reranker (LQOO - LR),2,4,0.0,0.0,0.0,0.0,0.0,0.0,0.07692307692307693,0.07692307692307693
+I love listening to songs and chill,Reranker (LQOO - Ridge),2,4,0.0,0.0,0.0,0.1,0.5,0.20438239758848611,0.14285714285714285,0.11490683229813664
+I met my friends after 10 years,CLIP baseline,5,14,0.6,0.6,0.6992148198508501,0.4,0.8,0.8122682216087223,1.0,0.7267857142857143
+I met my friends after 10 years,Description hybrid (raw),5,14,0.2,0.2,0.3391602052736161,0.2,0.4,0.44615333764087994,1.0,0.32680044593088076
+I met my friends after 10 years,Description hybrid (calibrated),5,14,0.6,0.6,0.7227265726449519,0.3,0.6,0.7227265726449519,1.0,0.700952380952381
+I met my friends after 10 years,Reranker (LQOO - LR),5,14,0.2,0.2,0.3391602052736161,0.2,0.4,0.45221360703148816,1.0,0.33198805838124723
+I met my friends after 10 years,Reranker (LQOO - Ridge),5,14,0.2,0.2,0.3391602052736161,0.2,0.4,0.4599715079731103,1.0,0.3574961597542242
+i skipped the class but later found quiz was conducted there,CLIP baseline,4,19,0.4,0.5,0.5413996682199069,0.2,0.5,0.5413996682199069,1.0,0.4185736677115987
+i skipped the class but later found quiz was conducted there,Description hybrid (raw),4,19,0.0,0.0,0.0,0.0,0.0,0.0,0.07692307692307693,0.08258202371105597
+i skipped the class but later found quiz was conducted there,Description hybrid (calibrated),4,19,0.2,0.25,0.16812753627111746,0.2,0.5,0.29127873064148246,0.25,0.2037037037037037
+i skipped the class but later found quiz was conducted there,Reranker (LQOO - LR),4,19,0.2,0.25,0.24630238874073,0.1,0.25,0.24630238874073,0.5,0.18595238095238095
+i skipped the class but later found quiz was conducted there,Reranker (LQOO - Ridge),4,19,0.2,0.25,0.24630238874073,0.1,0.25,0.24630238874073,0.5,0.2003822003822004
+i think i fell in love with her,CLIP baseline,1,3,0.0,0.0,0.0,0.0,0.0,0.0,0.030303030303030304,0.030303030303030304
+i think i fell in love with her,Description hybrid (raw),1,3,0.0,0.0,0.0,0.0,0.0,0.0,0.013333333333333334,0.013333333333333334
+i think i fell in love with her,Description hybrid (calibrated),1,3,0.0,0.0,0.0,0.0,0.0,0.0,0.022222222222222223,0.022222222222222223
+i think i fell in love with her,Reranker (LQOO - LR),1,3,0.0,0.0,0.0,0.0,0.0,0.0,0.04,0.04
+i think i fell in love with her,Reranker (LQOO - Ridge),1,3,0.0,0.0,0.0,0.0,0.0,0.0,0.04,0.04
+i think i love her,CLIP baseline,6,73,0.6,0.5,0.6548086577531307,0.4,0.6666666666666666,0.6796878192480581,1.0,0.582276850133993
+i think i love her,Description hybrid (raw),6,73,0.2,0.16666666666666666,0.16958010263680806,0.2,0.3333333333333333,0.24676163983887406,0.3333333333333333,0.22927290402160094
+i think i love her,Description hybrid (calibrated),6,73,0.6,0.5,0.7227265726449519,0.4,0.6666666666666666,0.7526136409516659,1.0,0.6870039682539683
+i think i love her,Reranker (LQOO - LR),6,73,0.6,0.5,0.4468535299918563,0.3,0.5,0.3986875657977409,0.3333333333333333,0.34529295876507177
+i think i love her,Reranker (LQOO - Ridge),6,73,0.6,0.5,0.4468535299918563,0.4,0.6666666666666666,0.4941479988872082,0.3333333333333333,0.41313131313131307
+i was caught cheating in exams,CLIP baseline,7,38,0.2,0.14285714285714285,0.14606834984270645,0.2,0.2857142857142857,0.2162957183053307,0.25,0.1750180978441848
+i was caught cheating in exams,Description hybrid (raw),7,38,0.0,0.0,0.0,0.1,0.14285714285714285,0.09162544430476362,0.14285714285714285,0.10243527648700902
+i was caught cheating in exams,Description hybrid (calibrated),7,38,0.2,0.14285714285714285,0.14606834984270645,0.2,0.2857142857142857,0.20509662144948262,0.25,0.1580780823897768
+i was caught cheating in exams,Reranker (LQOO - LR),7,38,0.8,0.5714285714285714,0.8539316501572937,0.5,0.7142857142857143,0.7899917627398735,1.0,0.7224021592442644
+i was caught cheating in exams,Reranker (LQOO - Ridge),7,38,0.8,0.5714285714285714,0.8687949224876582,0.5,0.7142857142857143,0.7957503936198023,1.0,0.7338703902613677
+i was waiting to study at night but the electricity goes off,CLIP baseline,8,33,0.2,0.125,0.3391602052736161,0.2,0.25,0.32605954121156705,1.0,0.2575461405077819
+i was waiting to study at night but the electricity goes off,Description hybrid (raw),8,33,0.0,0.0,0.0,0.1,0.125,0.09010000865236768,0.16666666666666666,0.14013071457553625
+i was waiting to study at night but the electricity goes off,Description hybrid (calibrated),8,33,0.2,0.125,0.3391602052736161,0.2,0.25,0.32605954121156705,1.0,0.26875349113252334
+i was waiting to study at night but the electricity goes off,Reranker (LQOO - LR),8,33,0.6,0.375,0.6548086577531307,0.3,0.375,0.48835054676924156,1.0,0.5245871707268766
+i was waiting to study at night but the electricity goes off,Reranker (LQOO - Ridge),8,33,0.6,0.375,0.6548086577531307,0.3,0.375,0.48835054676924156,1.0,0.49417613636363633
+its been long i havent been to my home,CLIP baseline,1,7,0.2,1.0,0.38685280723454163,0.1,1.0,0.38685280723454163,0.2,0.2
+its been long i havent been to my home,Description hybrid (raw),1,7,0.0,0.0,0.0,0.0,0.0,0.0,0.019230769230769232,0.019230769230769232
+its been long i havent been to my home,Description hybrid (calibrated),1,7,0.0,0.0,0.0,0.1,1.0,0.31546487678572877,0.125,0.125
+its been long i havent been to my home,Reranker (LQOO - LR),1,7,0.2,1.0,0.6309297535714575,0.1,1.0,0.6309297535714575,0.5,0.5
+its been long i havent been to my home,Reranker (LQOO - Ridge),1,7,0.2,1.0,1.0,0.1,1.0,1.0,1.0,1.0
+its raining outside i am so happy,CLIP baseline,5,42,0.4,0.4,0.38356636737133565,0.3,0.6,0.48160565320269266,0.5,0.32568627450980386
+its raining outside i am so happy,Description hybrid (raw),5,42,0.0,0.0,0.0,0.1,0.2,0.10699313236726378,0.125,0.07839261285909713
+its raining outside i am so happy,Description hybrid (calibrated),5,42,0.4,0.4,0.30078518014914984,0.2,0.4,0.30078518014914984,0.3333333333333333,0.22513719030266727
+its raining outside i am so happy,Reranker (LQOO - LR),5,42,0.6,0.6,0.6164336326286644,0.3,0.6,0.6164336326286644,1.0,0.4596584440227704
+its raining outside i am so happy,Reranker (LQOO - Ridge),5,42,0.6,0.6,0.639945385422766,0.3,0.6,0.639945385422766,1.0,0.4887565308254963
+my plan was cancelled,CLIP baseline,3,16,0.2,0.3333333333333333,0.46927872602275644,0.1,0.3333333333333333,0.46927872602275644,1.0,0.3521072796934866
+my plan was cancelled,Description hybrid (raw),3,16,0.0,0.0,0.0,0.1,0.3333333333333333,0.14126697285982898,0.1111111111111111,0.05627822944896115
+my plan was cancelled,Description hybrid (calibrated),3,16,0.2,0.3333333333333333,0.46927872602275644,0.1,0.3333333333333333,0.46927872602275644,1.0,0.3519851795713865
+my plan was cancelled,Reranker (LQOO - LR),3,16,0.2,0.3333333333333333,0.2960819109658652,0.1,0.3333333333333333,0.2960819109658652,0.5,0.25641025641025644
+my plan was cancelled,Reranker (LQOO - Ridge),3,16,0.2,0.3333333333333333,0.2960819109658652,0.1,0.3333333333333333,0.2960819109658652,0.5,0.23124999999999998
+she was my crush but i found she had a boyfriend,CLIP baseline,9,16,0.2,0.1111111111111111,0.13120507751234178,0.2,0.2222222222222222,0.15887143153726957,0.2,0.16888633623662336
+she was my crush but i found she had a boyfriend,Description hybrid (raw),9,16,0.2,0.1111111111111111,0.13120507751234178,0.1,0.1111111111111111,0.09092803061897883,0.2,0.1338993222120157
+she was my crush but i found she had a boyfriend,Description hybrid (calibrated),9,16,0.0,0.0,0.0,0.2,0.2222222222222222,0.14629191738978584,0.14285714285714285,0.16081658545023123
+she was my crush but i found she had a boyfriend,Reranker (LQOO - LR),9,16,0.4,0.2222222222222222,0.38356636737133565,0.3,0.3333333333333333,0.3365757659984724,0.5,0.24858965620941298
+she was my crush but i found she had a boyfriend,Reranker (LQOO - Ridge),9,16,0.4,0.2222222222222222,0.38356636737133565,0.3,0.3333333333333333,0.3365757659984724,0.5,0.2631613957700914
+sir asked for homework but i havent done it,CLIP baseline,12,37,0.2,0.08333333333333333,0.14606834984270645,0.4,0.3333333333333333,0.3159817773843634,0.25,0.29985988951253145
+sir asked for homework but i havent done it,Description hybrid (raw),12,37,0.2,0.08333333333333333,0.16958010263680806,0.1,0.08333333333333333,0.11004588314904008,0.3333333333333333,0.20302478322326475
+sir asked for homework but i havent done it,Description hybrid (calibrated),12,37,0.4,0.16666666666666666,0.30078518014914984,0.3,0.25,0.26462022272743835,0.3333333333333333,0.2835633469182526
+sir asked for homework but i havent done it,Reranker (LQOO - LR),12,37,0.2,0.08333333333333333,0.21398626473452756,0.3,0.25,0.2758471541718663,0.5,0.22223142450421676
+sir asked for homework but i havent done it,Reranker (LQOO - Ridge),12,37,0.2,0.08333333333333333,0.21398626473452756,0.3,0.25,0.2758471541718663,0.5,0.2313117556322424
+sir started the project review but i have not even started it,CLIP baseline,1,4,0.0,0.0,0.0,0.0,0.0,0.0,0.021739130434782608,0.021739130434782608
+sir started the project review but i have not even started it,Description hybrid (raw),1,4,0.0,0.0,0.0,0.0,0.0,0.0,0.025,0.025
+sir started the project review but i have not even started it,Description hybrid (calibrated),1,4,0.0,0.0,0.0,0.0,0.0,0.0,0.023809523809523808,0.023809523809523808
+sir started the project review but i have not even started it,Reranker (LQOO - LR),1,4,0.2,1.0,0.43067655807339306,0.1,1.0,0.43067655807339306,0.25,0.25
+sir started the project review but i have not even started it,Reranker (LQOO - Ridge),1,4,0.2,1.0,0.43067655807339306,0.1,1.0,0.43067655807339306,0.25,0.25
+there is a lot of work to do but i dont want to do anything,CLIP baseline,2,5,0.4,1.0,0.8772153153380493,0.2,1.0,0.8772153153380493,1.0,0.75
+there is a lot of work to do but i dont want to do anything,Description hybrid (raw),2,5,0.0,0.0,0.0,0.1,0.5,0.19342640361727081,0.125,0.08377659574468085
+there is a lot of work to do but i dont want to do anything,Description hybrid (calibrated),2,5,0.2,0.5,0.6131471927654584,0.2,1.0,0.8315546295836225,1.0,0.6666666666666666
+there is a lot of work to do but i dont want to do anything,Reranker (LQOO - LR),2,5,0.0,0.0,0.0,0.2,1.0,0.39780880120575696,0.14285714285714285,0.19642857142857142
+there is a lot of work to do but i dont want to do anything,Reranker (LQOO - Ridge),2,5,0.0,0.0,0.0,0.2,1.0,0.39780880120575696,0.14285714285714285,0.19642857142857142
+today was my project review but i have not completed it.,CLIP baseline,4,5,0.0,0.0,0.0,0.0,0.0,0.0,0.045454545454545456,0.04216306052631041
+today was my project review but i have not completed it.,Description hybrid (raw),4,5,0.0,0.0,0.0,0.0,0.0,0.0,0.022727272727272728,0.035403180410920346
+today was my project review but i have not completed it.,Description hybrid (calibrated),4,5,0.0,0.0,0.0,0.0,0.0,0.0,0.030303030303030304,0.03817163228927935
+today was my project review but i have not completed it.,Reranker (LQOO - LR),4,5,0.8,1.0,1.0,0.4,1.0,1.0,1.0,1.0
+today was my project review but i have not completed it.,Reranker (LQOO - Ridge),4,5,0.8,1.0,1.0,0.4,1.0,1.0,1.0,1.0
+tomorrow is my deadline for one project but i have not started yet,CLIP baseline,6,9,0.0,0.0,0.0,0.0,0.0,0.0,0.04,0.05618072221695559
+tomorrow is my deadline for one project but i have not started yet,Description hybrid (raw),6,9,0.0,0.0,0.0,0.0,0.0,0.0,0.03125,0.05469763798086583
+tomorrow is my deadline for one project but i have not started yet,Description hybrid (calibrated),6,9,0.0,0.0,0.0,0.0,0.0,0.0,0.04,0.05521394822101328
+tomorrow is my deadline for one project but i have not started yet,Reranker (LQOO - LR),6,9,0.8,0.6666666666666666,0.7860137352654724,0.4,0.6666666666666666,0.7012899792965542,1.0,0.5760496671786994
+tomorrow is my deadline for one project but i have not started yet,Reranker (LQOO - Ridge),6,9,0.8,0.6666666666666666,0.7860137352654724,0.4,0.6666666666666666,0.7012899792965542,1.0,0.5791019303201507
